@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sinal da Sorte Itallo 2.0</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <h1>Sinal da Sorte <span>Itallo 2.0</span></h1>
+      <p class="subtitle">Análise simples de sinais da roleta — versão demo (tema dark)</p>
+    </header>
+
+    <main class="card">
+      <section class="input-area">
+        <label for="history">Insira os últimos números (separados por vírgula):</label>
+        <textarea id="history" placeholder="Ex: 7, 32, 15, 0, 26, 3, 19" rows="3"></textarea>
+        <div class="controls">
+          <button id="analyzeBtn" class="btn primary">Analisar</button>
+          <button id="exampleBtn" class="btn">Exemplo</button>
+        </div>
+      </section>
+
+      <section id="results" class="results hidden">
+        <div class="grid">
+          <div class="panel">
+            <h3>Resumo</h3>
+            <div id="summary"></div>
+          </div>
+          <div class="panel">
+            <h3>Distribuição</h3>
+            <div id="distribution"></div>
+          </div>
+          <div class="panel wide">
+            <h3>Sugestões</h3>
+            <div id="suggestions"></div>
+          </div>
+        </div>
+
+        <div class="analysis">
+          <h3>Análise detalhada</h3>
+          <pre id="details" class="details"></pre>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Desenvolvido por Itallo Maia — 2025</p>
+      <a href="README.md" target="_blank">README</a>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
